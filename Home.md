@@ -6,7 +6,7 @@ The goal of this project is to provide assistance with multi-person interaction 
 
 ### 1.1. INPUT  
 Below are input image examples of multi-person scenarios:  
-[[images/input_images | Input Images]]
+![Input images](images/input_images.png)
 
 The input for this will be real time image capture. The constraints will be good lighting so the face can be detected, as well as positioning of the device, and making sure the camera isn’t being blocked.
 
