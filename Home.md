@@ -3,6 +3,7 @@ Vanessa Lopez, Shashiraj Walsetwar, Devender Tuppada
 
 ## 1. Execution Instructions
 ### 1.1: Screenshot of files uploaded to canvas  
+This is how you insert images: [[https://github.com/vanessalicia8/Project3/blob/master/images/imgname.png|alt=description]]
 
 ### 1.2: Screenshot of directory view of temp file showing unzipped files and directory structure  
 
