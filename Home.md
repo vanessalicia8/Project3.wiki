@@ -1,4 +1,5 @@
 # Human Scenario Understanding  
+## Proposal  
 Vanessa Lopez, Shashiraj Walsetwar, Devender Tuppada  
 
 ## 1. GOAL  
