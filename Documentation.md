@@ -7,7 +7,7 @@ This is how you insert images: [[https://github.com/vanessalicia8/Project3/blob/
 
 ### 1.3: Screenshot of Android Studio running where you have opened up project file in "temp" directory  
 
-
+![](https://github.com/vanessalicia8/Project3/blob/main/images/code.jpeg)
 ### 1.4: Screenshot of running application  
 List any additional steps needed here.  
 
