@@ -30,14 +30,21 @@
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/starting.jpeg)  
 
 ### 3.2: Screenshot of active image showing application/results  
+Multiple Person tests:  
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/neutral_happy.JPG" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/two_happy.JPG" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/two_neutral.JPG" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/angry_fear.JPG" width = 400>
+
+Single Person tests:  
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/happy.jpeg)
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/neutral.jpeg)
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/sad.jpeg)
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/angry.jpeg)
-![](https://github.com/vanessalicia8/Project3/blob/main/images/multiple.jpeg)
+
 
 ## 4. Comments  
-Based on testing we performed 9 out of 10 images are accurate and were rightly detected. Our model sometimes fails when there are more than three persons in the same frame, this is the only drawback.
+Our app focused on the emotion detection of multiple people in one scene, rather than describing the scenario itself, as had originally been proposed. Based on testing we performed 7 out of 10 images are accurate and were rightly detected. Our model sometimes detects false positives with faces, and it has trouble detecting faces when they are not facing the camera straight-on, due to the dataset it was trained on.
 
 ## 5. Youtube URL  
 paste url here  
