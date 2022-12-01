@@ -30,17 +30,20 @@
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/starting.jpeg)  
 
 ### 3.2: Screenshot of active image showing application/results  
-Multiple Person tests:  
-<img src="https://github.com/vanessalicia8/Project3/blob/main/images/neutral_happy.JPG" width = 400>
-<img src="https://github.com/vanessalicia8/Project3/blob/main/images/two_happy.JPG" width = 400>
-<img src="https://github.com/vanessalicia8/Project3/blob/main/images/two_neutral.JPG" width = 400>
-<img src="https://github.com/vanessalicia8/Project3/blob/main/images/angry_fear.JPG" width = 400>
+Multiple Person tests - VERSION 2.5:  
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/app_results1.jpg" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/app_results2.jpg" width = 400>  
 
-Single Person tests:  
-![](https://github.com/vanessalicia8/Project3/blob/main/images/happy.jpeg)
-![](https://github.com/vanessalicia8/Project3/blob/main/images/neutral.jpeg)
-![](https://github.com/vanessalicia8/Project3/blob/main/images/sad.jpeg)
-![](https://github.com/vanessalicia8/Project3/blob/main/images/angry.jpeg)
+ Multiple Person tests - VERSION 2:  
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/neutral_happy.JPG" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/two_neutral.JPG" width = 600>  
+
+Single Person tests - VERSION 1:  
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/happy.jpeg" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/neutral.jpeg" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/sad.jpeg" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/angry.jpeg" width = 400>
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/celeb_test.JPG" width = 800>
 
 
 ## 4. Comments  
