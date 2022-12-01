@@ -48,6 +48,7 @@ Our app focused on the emotion detection of multiple people in one scene, rather
 
 Training Graph:  
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/graph.jpg)
+![](https://github.com/vanessalicia8/Project3/blob/main/images/graph2.jpg)
 
 ## 5. Youtube URL  
 [Youtube Video found here  ](https://youtu.be/lT-8t58cT7Y)
