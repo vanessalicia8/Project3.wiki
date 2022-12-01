@@ -36,7 +36,7 @@ Multiple Person tests - VERSION 2.5:
 
  Multiple Person tests - VERSION 2:  
 <img src="https://github.com/vanessalicia8/Project3/blob/main/images/neutral_happy.JPG" width = 400>
-<img src="https://github.com/vanessalicia8/Project3/blob/main/images/two_neutral.JPG" width = 600>  
+<img src="https://github.com/vanessalicia8/Project3/blob/main/images/two_neutral.JPG" width = 500>  
 
 Single Person tests - VERSION 1:  
 <img src="https://github.com/vanessalicia8/Project3/blob/main/images/happy.jpeg" width = 400>
