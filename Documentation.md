@@ -45,13 +45,13 @@ Single Person tests - VERSION 1:
 <img src="https://github.com/vanessalicia8/Project3/blob/main/images/angry.jpeg" width = 400>
 <img src="https://github.com/vanessalicia8/Project3/blob/main/images/celeb_test.JPG" width = 800>
 
-Video showing app running - Version 2.5:  
+### Video showing app running - Version 2.5:  
 [Results Video  ](https://youtu.be/wArcdmBsmec )
 
 ## 4. Comments  
 Our app focused on the emotion detection of multiple people in one scene and then displaying the majority emotion detected as the overall scenario result, rather than describing the scenario overall as was originally proposed. Based on the testing we performed, 7 out of 10 images accurately detected emotions. Our model sometimes detects false positives with faces, and it has trouble detecting faces when they are not facing the camera straight-on, due to the image dataset it was trained with.
 
-Training Graph:  
+### Training Graph:  
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/graph.jpg)
 ![](https://github.com/vanessalicia8/Project3/blob/main/images/graph2.jpg)
 
